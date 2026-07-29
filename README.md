@@ -1,5 +1,3 @@
-# AI-ML Assignment 7
-
 # Customer Segmentation using K-Means Clustering and PCA
 
 ---
